@@ -182,6 +182,19 @@
       "added": "2026-10-17",
       "title_en": "Command Front",
       "short": "ابنِ قاعدتك وحدك أو ضد صديقك على هاتفين"
+    },
+    {
+      "id": "airfryer",
+      "title": "القلاية الهوائية",
+      "blurb": "قلايتان هوائيتان تطبخان الطعام نفسه في الوقت نفسه، والمؤشر يتحرك نحو العلامة الذهبية بسرعة تتغيّر. المس الشاشة لتسحب سلتك: الأقرب إلى 100% ذهبي يأخذ الجولة، فالأبكر نيّ والمتأخر محروق، وأول من يفوز بـ5 جولات يفوز. يتوفر تدريب ضد الكمبيوتر.",
+      "players": 2,
+      "minutes": "3 min",
+      "mode": "realtime",
+      "accent": "#F2A20C",
+      "art": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\">\n  <rect x=\"4.2\" y=\"2.4\" width=\"15.6\" height=\"19.2\" rx=\"4\" stroke=\"currentColor\" stroke-width=\"1.8\"/>\n  <circle cx=\"12\" cy=\"10\" r=\"4.4\" stroke=\"#F2A20C\" stroke-width=\"1.8\"/>\n  <path d=\"M12 10V7.2\" stroke=\"#F2A20C\" stroke-width=\"1.6\"/>\n  <circle cx=\"12\" cy=\"10\" r=\"1\" fill=\"#F2A20C\"/>\n  <path d=\"M9 17.6h6\" stroke=\"currentColor\" stroke-width=\"2.4\"/>\n</svg>",
+      "added": "2026-12-24",
+      "title_en": "Air Fryer",
+      "short": "اسحب السلة في اللحظة الذهبية"
     }
   ]
 }
